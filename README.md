@@ -1,5 +1,5 @@
 
-# Pizza-Track 🍕
+# trabajo: Pizza-Track por Emmanuel Ríos sánchez  
 
 Proyecto en Java que simula el sistema de gestión de pedidos de una pizzería utilizando **pilas implementadas manualmente con listas ligadas**.
 
@@ -42,15 +42,6 @@ Cuando se ejecuta **pop()**:
 1. Se guarda la pizza del tope.
 2. El tope se mueve al nodo siguiente.
 3. Se devuelve la pizza.
-
-## Compilación en VS Code
-
-Abrir la carpeta y ejecutar en terminal:
-
-```bash
-javac *.java
-java GestionPedidos
-```
 
 ## Menú del Sistema
 
