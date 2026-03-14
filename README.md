@@ -50,3 +50,13 @@ Cuando se ejecuta **pop()**:
 3 Rehacer pedido (Redo)  
 4 Mostrar pedido actual  
 0 Salir
+
+## Sustentación de código
+
+En el siguiente enlace se presenta la sustentación del código del proyecto, donde se explica la lógica de push(), pop() y demuestra el ciclo Undo/Redo.
+
+[Sustentación del código](https://drive.google.com/file/d/1I8R4SZvKeGWD8XpvAC4Ycsa4WjQ6E5z3/view?usp=sharing) 
+
+## Imagen de la consola y programa ejecutado
+
+[Ver imagen de la consola y del programa ejecutado](https://drive.google.com/file/d/1ma0Wv3Ml94lAZpYiTIFjTA0-8VVHTkCL/view?usp=sharing) 
